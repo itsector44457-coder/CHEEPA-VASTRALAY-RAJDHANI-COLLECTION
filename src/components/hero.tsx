@@ -7,7 +7,7 @@ export default function Hero() {
   const { current, setCurrent } = useSlideshow();
 
   return (
-    <section id="home" aria-label="Welcome" className="relative h-[calc(100svh-7.5rem)] min-h-[480px] overflow-hidden bg-navy">
+    <section id="home" aria-label="Welcome" className="relative h-[75vh] min-h-[440px] overflow-hidden bg-navy md:h-[calc(100vh-7.5rem)]">
       <SlideshowImages sizes="100vw" priority />
       <div className="absolute inset-0 bg-navy/20" aria-hidden="true" />
 
@@ -20,7 +20,7 @@ export default function Hero() {
         </a>
       </div>
 
-      <div className="absolute bottom-5 left-1/2 flex -translate-x-1/2 gap-2.5">
+      <div className="absolute bottom-3 left-1/2 flex -translate-x-1/2 gap-1">
         {slides.map((slide, index) => (
           <button
             key={slide.src}
@@ -28,8 +28,10 @@ export default function Hero() {
             aria-label={`Show photo ${index + 1}`}
             aria-current={index === current}
             onClick={() => setCurrent(index)}
-            className={`h-2.5 rounded-full transition-all ${index === current ? "w-8 bg-gold" : "w-2.5 bg-white/70 hover:bg-white"}`}
-          />
+            className="flex size-8 items-center justify-center"
+          >
+            <span className={`h-2.5 rounded-full transition-all ${index === current ? "w-8 bg-gold" : "w-2.5 bg-white/70 hover:bg-white"}`} />
+          </button>
         ))}
       </div>
     </section>
