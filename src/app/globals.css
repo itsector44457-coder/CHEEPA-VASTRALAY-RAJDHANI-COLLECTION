@@ -1,10 +1,10 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-navy: #0b1f3a;
-  --color-navy-600: #16325c;
-  --color-gold: #c9a227;
-  --color-gold-600: #b08a1e;
+  --color-navy: #2c2e39;
+  --color-navy-600: #3f4250;
+  --color-gold: #d8125b;
+  --color-gold-600: #b00e4a;
   --color-cream: #fbf8f1;
   --color-ivory: #fdfbf6;
   --color-line: #e6dcc3;

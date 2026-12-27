@@ -16,7 +16,7 @@ export default function Footer() {
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-16 sm:px-6 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
         <div>
           <a href="#home" className="flex items-center gap-2.5">
-            <span className="flex size-10 items-center justify-center rounded-xl bg-gold text-navy">
+            <span className="flex size-10 items-center justify-center rounded-xl bg-gold text-white">
               <Shirt className="size-5" aria-hidden="true" />
             </span>
             <span className="font-heading text-sm font-bold tracking-wide">CHEEPA VASTRALAY RAJDHANI COLLECTION</span>
@@ -28,7 +28,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"
-              className="flex size-11 items-center justify-center rounded-full bg-white/10 transition hover:-translate-y-0.5 hover:bg-gold hover:text-navy"
+              className="flex size-11 items-center justify-center rounded-full bg-white/10 transition hover:-translate-y-0.5 hover:bg-gold hover:text-white"
             >
               <InstagramIcon className="size-5" aria-hidden="true" />
             </a>
@@ -37,7 +37,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="WhatsApp"
-              className="flex size-11 items-center justify-center rounded-full bg-white/10 transition hover:-translate-y-0.5 hover:bg-gold hover:text-navy"
+              className="flex size-11 items-center justify-center rounded-full bg-white/10 transition hover:-translate-y-0.5 hover:bg-gold hover:text-white"
             >
               <MessageCircle className="size-5" aria-hidden="true" />
             </a>
@@ -45,27 +45,27 @@ export default function Footer() {
         </div>
 
         <nav aria-label="Footer">
-          <h2 className="font-heading text-sm font-semibold uppercase tracking-[0.15em] text-gold">Quick links</h2>
+          <h2 className="font-heading text-sm font-semibold uppercase tracking-[0.15em] text-white">Quick links</h2>
           <ul className="mt-5 space-y-3 text-sm">
             {quickLinks.map((link) => (
               <li key={link.href}>
-                <a href={link.href} className="text-white/75 transition hover:text-gold">{link.label}</a>
+                <a href={link.href} className="text-white/75 transition hover:text-white">{link.label}</a>
               </li>
             ))}
           </ul>
         </nav>
 
         <div>
-          <h2 className="font-heading text-sm font-semibold uppercase tracking-[0.15em] text-gold">Business hours</h2>
+          <h2 className="font-heading text-sm font-semibold uppercase tracking-[0.15em] text-white">Business hours</h2>
           <p className="mt-5 text-sm leading-relaxed text-white/75">{business.hoursNote}</p>
           <p className="mt-2 text-sm text-white/75">
             Phone / WhatsApp:{" "}
-            <a href={business.phoneHref} className="hover:text-gold">{business.phoneDisplay}</a>
+            <a href={business.phoneHref} className="hover:text-white">{business.phoneDisplay}</a>
           </p>
         </div>
 
         <div>
-          <h2 className="font-heading text-sm font-semibold uppercase tracking-[0.15em] text-gold">Address</h2>
+          <h2 className="font-heading text-sm font-semibold uppercase tracking-[0.15em] text-white">Address</h2>
           <address className="mt-5 not-italic text-sm leading-relaxed text-white/75">
             {business.addressLines.map((line) => (
               <span key={line} className="block">{line}</span>

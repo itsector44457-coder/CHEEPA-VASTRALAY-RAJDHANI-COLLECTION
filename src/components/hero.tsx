@@ -14,7 +14,7 @@ export default function Hero() {
       <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
         <a
           href="#services"
-          className="pointer-events-auto bg-gold px-10 py-4 text-sm font-bold uppercase tracking-[0.2em] text-navy shadow-xl transition hover:-translate-y-0.5 hover:bg-gold-600 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-white/70 sm:px-14 sm:py-5 sm:text-base"
+          className="pointer-events-auto bg-gold px-10 py-4 text-sm font-bold uppercase tracking-[0.2em] text-white shadow-xl transition hover:-translate-y-0.5 hover:bg-gold-600 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-white/70 sm:px-14 sm:py-5 sm:text-base"
         >
           Welcome
         </a>

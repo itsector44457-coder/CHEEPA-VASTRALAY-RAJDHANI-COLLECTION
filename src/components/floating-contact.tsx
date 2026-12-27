@@ -33,7 +33,7 @@ export default function FloatingContact() {
         href={`sms:+${business.whatsappNumber}`}
         aria-label={`Send a text message to ${business.phoneDisplay}`}
         title="Send message"
-        className={`${buttonClass} bg-gold text-navy`}
+        className={`${buttonClass} bg-gold text-white`}
       >
         <MessageSquare className="size-6" aria-hidden="true" />
       </a>
