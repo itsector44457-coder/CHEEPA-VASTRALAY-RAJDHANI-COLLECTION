@@ -36,7 +36,7 @@ export default function Offerings() {
         <div className="mt-14 grid gap-8 md:grid-cols-3">
           {services.map((s) => (
             <article key={s.title} className="group flex flex-col overflow-hidden rounded-md border border-navy/10 bg-white shadow-sm transition duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-navy/10">
-              <div className="relative aspect-[4/3] overflow-hidden bg-navy/5">
+              <div className="relative aspect-[4/3] overflow-hidden bg-navy/5 ring-1 ring-inset ring-gold/40">
                 <Image src={s.image} alt={s.alt} fill sizes="(min-width: 768px) 33vw, 100vw" className="object-cover transition duration-500 group-hover:scale-105" />
               </div>
               <div className="flex flex-1 flex-col p-7">

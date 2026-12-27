@@ -7,6 +7,7 @@ import Store from "@/components/store";
 import Testimonials from "@/components/testimonials";
 import Contact from "@/components/contact";
 import Footer from "@/components/footer";
+import SectionDivider from "@/components/section-divider";
 
 export default function Home() {
   return (
@@ -19,8 +20,11 @@ export default function Home() {
       <main id="main" className="flex-1">
         <Hero />
         <Offerings />
+        <SectionDivider />
         <ValueAdded />
+        <SectionDivider />
         <Store />
+        <SectionDivider />
         <Testimonials />
         <Contact />
       </main>
