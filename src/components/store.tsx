@@ -18,6 +18,13 @@ export default function Store() {
           </h2>
         </div>
 
+        <div className="relative mt-12 flex aspect-[21/9] min-h-56 flex-col items-center justify-center overflow-hidden rounded-3xl bg-navy px-6 text-center text-white shadow-xl">
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(201,162,39,0.35),transparent_55%)]" aria-hidden="true" />
+          <p className="relative text-sm font-bold uppercase tracking-[0.3em] text-gold">Sada Colony · Bhopal Road (AH-47)</p>
+          <p className="relative mt-3 font-heading text-2xl font-bold sm:text-4xl">{business.name}</p>
+          <p className="relative mt-3 text-sm text-white/70">Store photo coming soon</p>
+        </div>
+
         <ul className="mt-12 grid gap-6 md:grid-cols-3">
           {facts.map(({ icon: Icon, label, value, link, linkText }) => (
             <li key={label} className="flex flex-col rounded-2xl bg-navy p-8 text-white transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-navy/30">
