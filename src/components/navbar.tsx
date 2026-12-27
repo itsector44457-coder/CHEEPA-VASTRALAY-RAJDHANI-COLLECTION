@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { SlideshowImages } from "@/components/slideshow";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { business, whatsappLink } from "@/lib/business";
 
@@ -27,7 +28,12 @@ export default function Navbar() {
   }, []);
 
   return (
-    <header className={`sticky top-0 z-50 text-white transition-colors duration-300 ${scrolled ? "bg-navy/95 shadow-lg shadow-navy/20 backdrop-blur" : "bg-transparent"}`}>
+    <header className="sticky top-0 z-50 overflow-hidden bg-navy text-white shadow-lg shadow-navy/20 transition-shadow duration-300">
+      {/* Same slideshow photo as the home page, shown behind the header at the top of the page */}
+      <div className={`pointer-events-none absolute inset-0 transition-opacity duration-300 ${scrolled ? "opacity-0" : "opacity-100"}`} aria-hidden="true">
+        <SlideshowImages sizes="100vw" />
+        <div className="absolute inset-0 bg-navy/35" />
+      </div>
       <nav aria-label="Main" className="relative mx-auto flex max-w-7xl items-center justify-between gap-6 px-4 py-4 sm:px-6 lg:px-8">
         <a href="#home" className="shrink-0" aria-label={`${business.name} home`}>
           <span className="block font-heading text-xl font-bold uppercase tracking-[0.18em] sm:text-2xl">CHEEPA VASTRALAY</span>

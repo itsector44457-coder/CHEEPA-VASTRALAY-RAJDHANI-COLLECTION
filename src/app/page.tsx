@@ -7,11 +7,12 @@ import Store from "@/components/store";
 import Testimonials from "@/components/testimonials";
 import Contact from "@/components/contact";
 import Footer from "@/components/footer";
+import { SlideshowProvider } from "@/components/slideshow";
 import SectionDivider from "@/components/section-divider";
 
 export default function Home() {
   return (
-    <>
+    <SlideshowProvider>
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2">
         Skip to content
       </a>
@@ -29,6 +30,6 @@ export default function Home() {
         <Contact />
       </main>
       <Footer />
-    </>
+    </SlideshowProvider>
   );
 }
