@@ -6,8 +6,8 @@ import { business, whatsappLink } from "@/lib/business";
 
 const links = [
   { href: "#home", label: "Home" },
-  { href: "#about", label: "About" },
-  { href: "#offerings", label: "Products" },
+  { href: "#services", label: "Services" },
+  { href: "#store", label: "Our Store" },
   { href: "#testimonials", label: "Testimonials" },
   { href: "#contact", label: "Contact" },
 ];

@@ -1,9 +1,8 @@
 import Navbar from "@/components/navbar";
 import Hero from "@/components/hero";
-import TrustBar from "@/components/trust-bar";
-import About from "@/components/about";
 import Offerings from "@/components/offerings";
-import WhyUs from "@/components/why-us";
+import ValueAdded from "@/components/value-added";
+import Store from "@/components/store";
 import Testimonials from "@/components/testimonials";
 import Contact from "@/components/contact";
 import Footer from "@/components/footer";
@@ -17,10 +16,9 @@ export default function Home() {
       <Navbar />
       <main id="main" className="flex-1">
         <Hero />
-        <TrustBar />
-        <About />
         <Offerings />
-        <WhyUs />
+        <ValueAdded />
+        <Store />
         <Testimonials />
         <Contact />
       </main>

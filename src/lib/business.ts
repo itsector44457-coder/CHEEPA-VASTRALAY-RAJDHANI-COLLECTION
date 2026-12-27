@@ -15,6 +15,10 @@ export const business = {
     "Vijaipur, Raghogarh-Vijaypur",
     "Guna District, Madhya Pradesh 473226",
   ],
+  mapEmbedUrl:
+    "https://www.google.com/maps?q=" +
+    encodeURIComponent("CHEEPA VASTRALAY RAJDHANI COLLECTION, M.I.G 08, Sada Colony, Vijaypur, Madhya Pradesh 473226") +
+    "&output=embed",
   landmark: "Next to Reliance Smart Point, Bhopal Road (AH-47)",
   // Opening hours are not published online, so the site asks visitors to confirm via WhatsApp.
   copyrightYear: 2026,
