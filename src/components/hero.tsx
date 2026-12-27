@@ -8,6 +8,7 @@ export default function Hero() {
 
   return (
     <section id="home" aria-label="Welcome" className="relative h-[75vh] min-h-[440px] overflow-hidden bg-navy md:h-[calc(100vh-7.5rem)]">
+      <h1 className="sr-only">CHEEPA VASTRALAY RAJDHANI COLLECTION: clothing store in Sada Colony, Vijaypur, Bhopal Road, Guna</h1>
       <SlideshowImages sizes="100vw" priority />
       <div className="absolute inset-0 bg-navy/20" aria-hidden="true" />
 
