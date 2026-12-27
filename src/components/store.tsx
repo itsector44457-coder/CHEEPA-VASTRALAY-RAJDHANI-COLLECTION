@@ -16,6 +16,11 @@ export default function Store() {
           <h2 id="store-heading" className="mt-3 font-heading text-3xl font-bold tracking-tight text-navy sm:text-4xl">
             Find us on Bhopal Road
           </h2>
+          <p className="mt-4 leading-relaxed text-muted">
+            CHEEPA VASTRALAY RAJDHANI COLLECTION is a clothing store in Sada Colony, Vijaypur, Raghogarh-Vijaypur, Guna district,
+            Madhya Pradesh. We are on Bhopal Road (AH-47), next to Reliance Smart Point, and we sell all types of clothes for
+            men, women and kids.
+          </p>
         </div>
 
         <div className="relative mt-12 flex aspect-[21/9] min-h-56 flex-col items-center justify-center overflow-hidden rounded-md bg-navy px-6 text-center text-white shadow-xl before:pointer-events-none before:absolute before:inset-3 before:rounded-sm before:border before:border-gold/60 after:pointer-events-none after:absolute after:inset-5 after:rounded-sm after:border after:border-gold/25">
