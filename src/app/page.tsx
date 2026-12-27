@@ -9,6 +9,7 @@ import Contact from "@/components/contact";
 import Footer from "@/components/footer";
 import { SlideshowProvider } from "@/components/slideshow";
 import SectionDivider from "@/components/section-divider";
+import FloatingContact from "@/components/floating-contact";
 
 export default function Home() {
   return (
@@ -30,6 +31,7 @@ export default function Home() {
         <Contact />
       </main>
       <Footer />
+      <FloatingContact />
     </SlideshowProvider>
   );
 }
