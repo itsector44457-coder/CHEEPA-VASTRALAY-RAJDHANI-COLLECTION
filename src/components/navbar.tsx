@@ -20,10 +20,10 @@ export default function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 overflow-hidden bg-navy text-white shadow-lg shadow-navy/20">
-      {/* Blurred store photo behind the header, as in the reference design */}
+      {/* Clear store photo behind the header, same image as the home page */}
       <div className="pointer-events-none absolute inset-0" aria-hidden="true">
-        <Image src="/images/hero.jpg" alt="" fill sizes="100vw" className="object-cover opacity-40 blur-sm" />
-        <div className="absolute inset-0 bg-navy/70" />
+        <Image src="/images/hero.jpg" alt="" fill sizes="100vw" className="object-cover" />
+        <div className="absolute inset-0 bg-navy/35" />
       </div>
 
       <nav aria-label="Main" className="relative mx-auto flex max-w-7xl items-center justify-between gap-6 px-4 py-4 sm:px-6 lg:px-8">
