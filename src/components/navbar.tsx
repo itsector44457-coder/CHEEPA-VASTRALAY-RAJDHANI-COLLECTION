@@ -6,8 +6,8 @@ import { business, whatsappLink } from "@/lib/business";
 
 const links = [
   { href: "#home", label: "Home" },
-  { href: "#about", label: "About" },
-  { href: "#offerings", label: "Products" },
+  { href: "#services", label: "Services" },
+  { href: "#store", label: "Our Store" },
   { href: "#testimonials", label: "Testimonials" },
   { href: "#contact", label: "Contact" },
 ];
@@ -16,7 +16,7 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-navy/10 bg-white/90 backdrop-blur">
+    <header className="sticky top-0 z-50 border-b border-gold/40 bg-ivory/95 backdrop-blur">
       <nav aria-label="Main" className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
         <a href="#home" className="flex items-center gap-2.5" aria-label={`${business.name} home`}>
           <span className="flex size-10 items-center justify-center rounded-xl bg-navy text-gold">

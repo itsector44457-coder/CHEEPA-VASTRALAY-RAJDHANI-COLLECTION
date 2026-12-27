@@ -5,11 +5,13 @@
   --color-navy-600: #16325c;
   --color-gold: #c9a227;
   --color-gold-600: #b08a1e;
-  --color-cream: #faf7f2;
+  --color-cream: #fbf8f1;
+  --color-ivory: #fdfbf6;
+  --color-line: #e6dcc3;
   --color-ink: #1b1f27;
   --color-muted: #5b6474;
   --font-sans: "Plus Jakarta Sans Variable", ui-sans-serif, system-ui, sans-serif;
-  --font-heading: "Poppins", var(--font-sans);
+  --font-heading: "Playfair Display", Georgia, serif;
 }
 
 html {
@@ -25,6 +27,7 @@ body {
 
 h1, h2, h3, h4 {
   font-family: var(--font-heading);
+  letter-spacing: -0.01em;
 }
 
 @media (prefers-reduced-motion: reduce) {

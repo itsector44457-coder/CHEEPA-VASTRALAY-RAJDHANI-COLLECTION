@@ -1,12 +1,13 @@
 import Navbar from "@/components/navbar";
+import TopBar from "@/components/top-bar";
 import Hero from "@/components/hero";
-import TrustBar from "@/components/trust-bar";
-import About from "@/components/about";
 import Offerings from "@/components/offerings";
-import WhyUs from "@/components/why-us";
+import ValueAdded from "@/components/value-added";
+import Store from "@/components/store";
 import Testimonials from "@/components/testimonials";
 import Contact from "@/components/contact";
 import Footer from "@/components/footer";
+import SectionDivider from "@/components/section-divider";
 
 export default function Home() {
   return (
@@ -14,13 +15,16 @@ export default function Home() {
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2">
         Skip to content
       </a>
+      <TopBar />
       <Navbar />
       <main id="main" className="flex-1">
         <Hero />
-        <TrustBar />
-        <About />
         <Offerings />
-        <WhyUs />
+        <SectionDivider />
+        <ValueAdded />
+        <SectionDivider />
+        <Store />
+        <SectionDivider />
         <Testimonials />
         <Contact />
       </main>
