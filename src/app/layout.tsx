@@ -1,9 +1,13 @@
 import type { Metadata } from "next";
+import "@fontsource-variable/plus-jakarta-sans";
+import "@fontsource/poppins/600.css";
+import "@fontsource/poppins/700.css";
 import "./globals.css";
+import { business } from "@/lib/business";
 
 export const metadata: Metadata = {
-  title: "CHEEPA VASTRALAY RAJDHANI Collection",
-  description: "CHEEPA VASTRALAY RAJDHANI Collection",
+  title: `${business.name} | Clothing Store in Sada Colony, Vijaypur`,
+  description: `${business.tagline} Find us at ${business.addressLines[0]}, ${business.addressLines[1]}, ${business.addressLines[2]}.`,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
