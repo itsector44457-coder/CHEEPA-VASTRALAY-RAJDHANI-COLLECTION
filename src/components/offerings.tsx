@@ -28,14 +28,14 @@ export default function Offerings() {
     <section id="services" className="scroll-mt-20 bg-white py-20 md:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
-          <p className="text-sm font-bold uppercase tracking-[0.2em] text-gold-600">Our services</p>
+          <p className="text-sm font-semibold uppercase tracking-[0.25em] text-gold-600">Our services</p>
           <h2 className="mt-3 font-heading text-3xl font-bold tracking-tight text-navy sm:text-4xl">Clothing for every member of the family</h2>
           <p className="mt-4 text-muted">Ask us about any category or item, and we will confirm stock on WhatsApp.</p>
         </div>
 
         <div className="mt-14 grid gap-8 md:grid-cols-3">
           {services.map((s) => (
-            <article key={s.title} className="group flex flex-col overflow-hidden rounded-2xl border border-navy/10 bg-white shadow-sm transition duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-navy/10">
+            <article key={s.title} className="group flex flex-col overflow-hidden rounded-md border border-navy/10 bg-white shadow-sm transition duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-navy/10">
               <div className="relative aspect-[4/3] overflow-hidden bg-navy/5">
                 <Image src={s.image} alt={s.alt} fill sizes="(min-width: 768px) 33vw, 100vw" className="object-cover transition duration-500 group-hover:scale-105" />
               </div>

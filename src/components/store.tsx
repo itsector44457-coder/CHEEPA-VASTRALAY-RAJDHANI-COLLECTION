@@ -12,13 +12,13 @@ export default function Store() {
     <section id="store" aria-labelledby="store-heading" className="scroll-mt-20 bg-white py-20 md:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
-          <p className="text-sm font-bold uppercase tracking-[0.2em] text-gold-600">Our store</p>
+          <p className="text-sm font-semibold uppercase tracking-[0.25em] text-gold-600">Our store</p>
           <h2 id="store-heading" className="mt-3 font-heading text-3xl font-bold tracking-tight text-navy sm:text-4xl">
             Find us on Bhopal Road
           </h2>
         </div>
 
-        <div className="relative mt-12 flex aspect-[21/9] min-h-56 flex-col items-center justify-center overflow-hidden rounded-3xl bg-navy px-6 text-center text-white shadow-xl">
+        <div className="relative mt-12 flex aspect-[21/9] min-h-56 flex-col items-center justify-center overflow-hidden rounded-md bg-navy px-6 text-center text-white shadow-xl">
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(201,162,39,0.35),transparent_55%)]" aria-hidden="true" />
           <p className="relative text-sm font-bold uppercase tracking-[0.3em] text-gold">Sada Colony · Bhopal Road (AH-47)</p>
           <p className="relative mt-3 font-heading text-2xl font-bold sm:text-4xl">{business.name}</p>
@@ -27,7 +27,7 @@ export default function Store() {
 
         <ul className="mt-12 grid gap-6 md:grid-cols-3">
           {facts.map(({ icon: Icon, label, value, link, linkText }) => (
-            <li key={label} className="flex flex-col rounded-2xl bg-navy p-8 text-white transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-navy/30">
+            <li key={label} className="flex flex-col rounded-md bg-navy p-8 text-white transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-navy/30">
               <Icon className="size-8 text-gold" aria-hidden="true" />
               <p className="mt-5 text-sm font-semibold uppercase tracking-[0.15em] text-white/60">{label}</p>
               <p className="mt-2 font-heading text-xl font-semibold">{value}</p>
@@ -54,7 +54,7 @@ export default function Store() {
               <span className="mt-2 block text-sm">{business.landmark}</span>
             </address>
           </div>
-          <div className="overflow-hidden rounded-2xl border border-navy/10 shadow-md lg:col-span-3">
+          <div className="overflow-hidden rounded-md border border-navy/10 shadow-md lg:col-span-3">
             <iframe
               src={business.mapEmbedUrl}
               title="Map showing CHEEPA VASTRALAY RAJDHANI COLLECTION in Sada Colony, Vijaypur"

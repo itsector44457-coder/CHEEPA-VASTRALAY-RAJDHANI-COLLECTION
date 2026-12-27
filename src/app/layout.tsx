@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import "@fontsource-variable/plus-jakarta-sans";
-import "@fontsource/poppins/600.css";
-import "@fontsource/poppins/700.css";
+import "@fontsource/playfair-display/400.css";
+import "@fontsource/playfair-display/600.css";
+import "@fontsource/playfair-display/700.css";
+import "@fontsource/playfair-display/400-italic.css";
 import "./globals.css";
 import { business } from "@/lib/business";
 

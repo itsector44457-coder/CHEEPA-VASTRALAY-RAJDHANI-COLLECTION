@@ -1,4 +1,5 @@
 import Navbar from "@/components/navbar";
+import TopBar from "@/components/top-bar";
 import Hero from "@/components/hero";
 import Offerings from "@/components/offerings";
 import ValueAdded from "@/components/value-added";
@@ -13,6 +14,7 @@ export default function Home() {
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2">
         Skip to content
       </a>
+      <TopBar />
       <Navbar />
       <main id="main" className="flex-1">
         <Hero />

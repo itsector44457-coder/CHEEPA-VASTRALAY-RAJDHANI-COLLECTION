@@ -12,9 +12,9 @@ export default function Hero() {
 
       <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-4 py-20 sm:px-6 md:py-32 lg:px-8">
         <div className="max-w-3xl">
-          <p className="text-sm font-bold uppercase tracking-[0.25em] text-gold">Sada Colony · Vijaypur · Bhopal Road</p>
-          <h1 className="mt-5 font-heading text-4xl font-bold leading-[1.1] tracking-tight sm:text-5xl lg:text-6xl">
-            All Types of Clothes for <span className="text-gold">the Whole Family</span>
+          <p className="flex items-center gap-4 text-sm font-semibold uppercase tracking-[0.25em] text-gold"><span className="h-px w-10 bg-gold" aria-hidden="true" />Sada Colony · Vijaypur · Bhopal Road</p>
+          <h1 className="mt-5 font-heading text-4xl font-normal leading-[1.15] tracking-tight sm:text-5xl lg:text-6xl">
+            All Types of Clothes for <span className="italic text-gold">the Whole Family</span>
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/80">
             Men’s, women’s and kids’ wear under one roof. Everyday essentials and festive outfits, all in one trusted store in Raghogarh-Vijaypur.

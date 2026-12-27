@@ -42,7 +42,7 @@ export default function Contact() {
       <section id="contact" className="scroll-mt-20 py-20 md:py-28">
         <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-5 lg:gap-16 lg:px-8">
           <div className="lg:col-span-2">
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-gold-600">Contact</p>
+            <p className="text-sm font-semibold uppercase tracking-[0.25em] text-gold-600">Contact</p>
             <h2 className="mt-3 font-heading text-3xl font-bold tracking-tight text-navy sm:text-4xl">Visit or get in touch</h2>
             <ul className="mt-8 space-y-6">
               <li className="flex gap-4">
@@ -87,7 +87,7 @@ export default function Contact() {
 
           <form
             onSubmit={handleSubmit}
-            className="rounded-3xl border border-navy/10 bg-white p-6 shadow-xl shadow-navy/5 sm:p-10 lg:col-span-3"
+            className="rounded-md border border-navy/10 bg-white p-6 shadow-xl shadow-navy/5 sm:p-10 lg:col-span-3"
             aria-describedby="form-help"
           >
             <h3 className="font-heading text-xl font-semibold text-navy">Send us a message</h3>

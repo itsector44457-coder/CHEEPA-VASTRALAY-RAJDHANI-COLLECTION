@@ -23,14 +23,14 @@ export default function ValueAdded() {
     <section aria-labelledby="value-heading" className="bg-cream py-20 md:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center">
-          <p className="text-sm font-bold uppercase tracking-[0.2em] text-gold-600">Value added services</p>
+          <p className="text-sm font-semibold uppercase tracking-[0.25em] text-gold-600">Value added services</p>
           <h2 id="value-heading" className="mt-3 font-heading text-3xl font-bold tracking-tight text-navy sm:text-4xl">
             Shopping made simple for your family
           </h2>
         </div>
         <div className="mt-14 grid gap-6 md:grid-cols-3">
           {items.map(({ icon: Icon, title, text }) => (
-            <article key={title} className="rounded-2xl border-t-4 border-gold bg-white p-8 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
+            <article key={title} className="rounded-md border-t-4 border-gold bg-white p-8 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
               <span className="flex size-12 items-center justify-center rounded-xl bg-navy text-gold">
                 <Icon className="size-6" aria-hidden="true" />
               </span>
