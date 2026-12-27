@@ -6,7 +6,7 @@ import InstagramIcon from "@/components/instagram-icon";
 import { business, whatsappLink } from "@/lib/business";
 
 const fieldClass =
-  "mt-2 w-full rounded-xl border border-navy/15 bg-white px-4 py-3 text-ink placeholder:text-muted/70 transition focus:border-navy focus:outline-none focus:ring-4 focus:ring-gold/30";
+  "mt-2 w-full rounded-md border border-navy/15 bg-white px-4 py-3 text-ink text-base placeholder:text-muted/70 transition focus:border-navy focus:outline-none focus:ring-4 focus:ring-gold/30";
 
 export default function Contact() {
   const [form, setForm] = useState({ name: "", contact: "", message: "" });
@@ -39,7 +39,7 @@ export default function Contact() {
         </div>
       </section>
 
-      <section id="contact" className="scroll-mt-20 py-20 md:py-28">
+      <section id="contact" className="scroll-mt-20 py-14 md:py-28">
         <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-5 lg:gap-16 lg:px-8">
           <div className="lg:col-span-2">
             <p className="text-sm font-semibold uppercase tracking-[0.25em] text-gold-600">Contact</p>

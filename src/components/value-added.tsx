@@ -20,7 +20,7 @@ const items = [
 
 export default function ValueAdded() {
   return (
-    <section aria-labelledby="value-heading" className="bg-cream py-20 md:py-28">
+    <section aria-labelledby="value-heading" className="bg-cream py-14 md:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center">
           <p className="text-sm font-semibold uppercase tracking-[0.25em] text-gold-600">Value added services</p>

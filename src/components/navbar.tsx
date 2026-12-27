@@ -34,10 +34,10 @@ export default function Navbar() {
         <SlideshowImages sizes="100vw" />
         <div className="absolute inset-0 bg-navy/35" />
       </div>
-      <nav aria-label="Main" className="relative mx-auto flex max-w-7xl items-center justify-between gap-6 px-4 py-4 sm:px-6 lg:px-8">
+      <nav aria-label="Main" className="relative mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 sm:py-4 lg:px-8">
         <a href="#home" className="shrink-0" aria-label={`${business.name} home`}>
-          <span className="block font-heading text-xl font-bold uppercase tracking-[0.18em] sm:text-2xl">CHEEPA VASTRALAY</span>
-          <span className="block text-[0.6rem] font-semibold tracking-[0.3em] text-white/75">RAJDHANI COLLECTION</span>
+          <span className="block font-heading text-lg font-bold uppercase tracking-[0.14em] sm:text-2xl sm:tracking-[0.18em]">CHEEPA VASTRALAY</span>
+          <span className="block text-[0.55rem] font-semibold tracking-[0.25em] text-white/75 sm:text-[0.6rem] sm:tracking-[0.3em]">RAJDHANI COLLECTION</span>
         </a>
 
         {/* Desktop: light translucent nav bar + CTA */}
