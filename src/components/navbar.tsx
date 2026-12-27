@@ -1,7 +1,6 @@
 "use client";
 
-import Image from "next/image";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { business, whatsappLink } from "@/lib/business";
 
@@ -17,15 +16,18 @@ const ctaHref = whatsappLink("Hello, I would like to know more about CHEEPA VAST
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  // Transparent at the top of the page; gains a navy background once the user scrolls.
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 40);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   return (
-    <header className="sticky top-0 z-50 overflow-hidden bg-navy text-white shadow-lg shadow-navy/20">
-      {/* Clear store photo behind the header, same image as the home page */}
-      <div className="pointer-events-none absolute inset-0" aria-hidden="true">
-        <Image src="/images/hero.jpg" alt="" fill sizes="100vw" className="object-cover" />
-        <div className="absolute inset-0 bg-navy/35" />
-      </div>
-
+    <header className={`sticky top-0 z-50 text-white transition-colors duration-300 ${scrolled ? "bg-navy/95 shadow-lg shadow-navy/20 backdrop-blur" : "bg-transparent"}`}>
       <nav aria-label="Main" className="relative mx-auto flex max-w-7xl items-center justify-between gap-6 px-4 py-4 sm:px-6 lg:px-8">
         <a href="#home" className="shrink-0" aria-label={`${business.name} home`}>
           <span className="block font-heading text-xl font-bold uppercase tracking-[0.18em] sm:text-2xl">CHEEPA VASTRALAY</span>
