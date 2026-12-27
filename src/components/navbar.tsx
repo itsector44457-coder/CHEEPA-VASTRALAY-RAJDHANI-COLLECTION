@@ -55,10 +55,10 @@ export default function Navbar() {
             href={ctaHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="ml-4 flex items-center gap-4 rounded-sm bg-gold py-2.5 pl-6 pr-2.5 font-semibold text-navy shadow-sm transition hover:bg-gold-600"
+            className="ml-4 flex items-center gap-4 rounded-sm bg-gold py-2.5 pl-6 pr-2.5 font-semibold text-white shadow-sm transition hover:bg-gold-600"
           >
             <span className="whitespace-nowrap text-[0.95rem]">Chat on WhatsApp</span>
-            <span className="flex size-8 items-center justify-center rounded-sm bg-navy text-gold" aria-hidden="true">
+            <span className="flex size-8 items-center justify-center rounded-sm bg-navy text-white" aria-hidden="true">
               <ArrowUpRight className="size-4" />
             </span>
           </a>
@@ -92,10 +92,10 @@ export default function Navbar() {
                 href={ctaHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-between gap-4 rounded-sm bg-gold py-3 pl-5 pr-2.5 font-semibold text-navy"
+                className="flex items-center justify-between gap-4 rounded-sm bg-gold py-3 pl-5 pr-2.5 font-semibold text-white"
               >
                 Chat on WhatsApp
-                <span className="flex size-8 items-center justify-center rounded-sm bg-navy text-gold" aria-hidden="true">
+                <span className="flex size-8 items-center justify-center rounded-sm bg-navy text-white" aria-hidden="true">
                   <ArrowUpRight className="size-4" />
                 </span>
               </a>

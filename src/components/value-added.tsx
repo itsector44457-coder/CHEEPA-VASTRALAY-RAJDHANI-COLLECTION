@@ -31,7 +31,7 @@ export default function ValueAdded() {
         <div className="mt-14 grid gap-6 md:grid-cols-3">
           {items.map(({ icon: Icon, title, text }) => (
             <article key={title} className="rounded-md border-t-4 border-gold bg-white p-8 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-              <span className="flex size-12 items-center justify-center rounded-xl bg-navy text-gold">
+              <span className="flex size-12 items-center justify-center rounded-xl bg-navy text-white">
                 <Icon className="size-6" aria-hidden="true" />
               </span>
               <h3 className="mt-6 font-heading text-lg font-semibold text-navy">{title}</h3>

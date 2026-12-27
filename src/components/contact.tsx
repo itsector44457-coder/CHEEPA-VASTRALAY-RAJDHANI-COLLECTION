@@ -22,10 +22,10 @@ export default function Contact() {
       <section aria-labelledby="cta-heading" className="bg-gold">
         <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 px-4 py-12 sm:px-6 md:flex-row md:items-center lg:px-8">
           <div>
-            <h2 id="cta-heading" className="font-heading text-2xl font-bold text-navy sm:text-3xl">
+            <h2 id="cta-heading" className="font-heading text-2xl font-bold text-white sm:text-3xl">
               Ready to find your next outfit?
             </h2>
-            <p className="mt-2 text-navy/80">Message us on WhatsApp and we will help you with stock and sizes.</p>
+            <p className="mt-2 text-white/90">Message us on WhatsApp and we will help you with stock and sizes.</p>
           </div>
           <a
             href={whatsappLink("Hello, I would like to know about the clothes available at CHEEPA VASTRALAY RAJDHANI COLLECTION.")}
@@ -135,7 +135,7 @@ export default function Contact() {
             </label>
             <button
               type="submit"
-              className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-gold px-7 py-3.5 font-semibold text-navy shadow-md transition hover:-translate-y-0.5 hover:bg-gold-600 hover:shadow-lg sm:w-auto"
+              className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-gold px-7 py-3.5 font-semibold text-white shadow-md transition hover:-translate-y-0.5 hover:bg-gold-600 hover:shadow-lg sm:w-auto"
             >
               <Send className="size-4" aria-hidden="true" />
               Send via WhatsApp

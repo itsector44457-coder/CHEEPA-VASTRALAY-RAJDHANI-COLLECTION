@@ -20,7 +20,7 @@ export default function Store() {
 
         <div className="relative mt-12 flex aspect-[21/9] min-h-56 flex-col items-center justify-center overflow-hidden rounded-md bg-navy px-6 text-center text-white shadow-xl before:pointer-events-none before:absolute before:inset-3 before:rounded-sm before:border before:border-gold/60 after:pointer-events-none after:absolute after:inset-5 after:rounded-sm after:border after:border-gold/25">
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(201,162,39,0.35),transparent_55%)]" aria-hidden="true" />
-          <p className="relative text-sm font-bold uppercase tracking-[0.3em] text-gold">Sada Colony · Bhopal Road (AH-47)</p>
+          <p className="relative text-sm font-bold uppercase tracking-[0.3em] text-white">Sada Colony · Bhopal Road (AH-47)</p>
           <p className="relative mt-3 font-heading text-2xl font-bold sm:text-4xl">{business.name}</p>
           <p className="relative mt-3 text-sm text-white/70">Store photo coming soon</p>
         </div>
@@ -28,14 +28,14 @@ export default function Store() {
         <ul className="mt-12 grid gap-6 md:grid-cols-3">
           {facts.map(({ icon: Icon, label, value, link, linkText }) => (
             <li key={label} className="flex flex-col rounded-md bg-navy p-8 text-white transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-navy/30">
-              <Icon className="size-8 text-gold" aria-hidden="true" />
+              <Icon className="size-8 text-white" aria-hidden="true" />
               <p className="mt-5 text-sm font-semibold uppercase tracking-[0.15em] text-white/60">{label}</p>
               <p className="mt-2 font-heading text-xl font-semibold">{value}</p>
               <a
                 href={link}
                 target={link.startsWith("tel:") ? undefined : "_blank"}
                 rel={link.startsWith("tel:") ? undefined : "noopener noreferrer"}
-                className="mt-6 inline-flex w-fit items-center gap-2 text-sm font-semibold text-gold underline-offset-4 hover:underline"
+                className="mt-6 inline-flex w-fit items-center gap-2 text-sm font-semibold text-white underline-offset-4 hover:underline"
               >
                 {linkText}
                 {link.startsWith("https://wa.me") && <MessageCircle className="size-4" aria-hidden="true" />}
